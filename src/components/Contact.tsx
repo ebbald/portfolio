@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Mail, Phone, MapPin, Send, Github, Linkedin, Twitter, MessageCircle } from 'lucide-react';
+import { Mail, Phone, MapPin, Send, Github, Linkedin, MessageCircle } from 'lucide-react';
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -54,7 +54,6 @@ const Contact = () => {
   const socialLinks = [
     { icon: Github, link: '#', color: 'hover:text-gray-900' },
     { icon: Linkedin, link: '#', color: 'hover:text-blue-600' },
-    { icon: Twitter, link: '#', color: 'hover:text-blue-400' },
     { icon: MessageCircle, link: '#', color: 'hover:text-green-600' }
   ];
 
@@ -67,7 +66,7 @@ const Contact = () => {
           </h2>
           <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
             ¿Tenés una idea que querés realizar?
-            ¡Me encantaría colaborar contigo en tu próximo proyecto!
+            ¡Me encantaría colaborar en tu próximo proyecto!
           </p>
         </div>
 

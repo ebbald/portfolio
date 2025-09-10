@@ -26,14 +26,12 @@ const About = () => {
             
             <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
               Soy estudiante de la Licenciatura en Sistemas con una gran pasión por la tecnología 
-              y el desarrollo de software. Me encanta resolver problemas complejos mediante 
-              soluciones elegantes y eficientes.
+              y el desarrollo de software. 
             </p>
             
             <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
-              Actualmente me encuentro en mi 2do año de carrera, enfocándome en tecnologías 
-              web modernas y metodologías ágiles de desarrollo. Siempre estoy buscando 
-              nuevos desafíos que me permitan crecer profesionalmente.
+              Actualmente me encuentro en mi 2° año de carrera, enfocándome en tecnologías 
+              web modernas y metodologías ágiles de desarrollo. 
             </p>
 
             <div className="pt-6">
